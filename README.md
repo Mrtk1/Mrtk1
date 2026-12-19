@@ -1,11 +1,11 @@
-mrtk@desktop
---------------------
-OS: Hackintosh (MacOS Sequoia 15) / Windows 11 (Dual Boot)
-Host: Custom Rig (i5-9400F / RX 580 / 16GB)
-Shell: PowerShell
-Editor: VS Code / VIM
-Languages: JS, C#, Python, C++, HTML
-Projects: Diary, Dictionaries, Websites, Portfolio
+            mrtk@desktop
+            --------------------
+            OS: Hackintosh (MacOS Sequoia 15) / Windows 11 (Dual Boot)
+            Host: Custom Rig (i5-9400F / RX 580 / 16GB)
+            Shell: PowerShell
+            Editor: VS Code / VIM
+            Languages: JS, C#, Python, C++, HTML
+            Projects: Diary, Dictionaries, Websites, Portfolio
 </pre>
 
 ### Tech Stack & Tools
